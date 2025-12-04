@@ -1,0 +1,14 @@
+c:\Users\User\OneDrive\Bureau\examDotnet\bin\Debug\net6.0\examDotnet.exe
+c:\Users\User\OneDrive\Bureau\examDotnet\bin\Debug\net6.0\examDotnet.deps.json
+c:\Users\User\OneDrive\Bureau\examDotnet\bin\Debug\net6.0\examDotnet.runtimeconfig.json
+c:\Users\User\OneDrive\Bureau\examDotnet\bin\Debug\net6.0\examDotnet.dll
+c:\Users\User\OneDrive\Bureau\examDotnet\bin\Debug\net6.0\examDotnet.pdb
+c:\Users\User\OneDrive\Bureau\examDotnet\obj\Debug\net6.0\examDotnet.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\User\OneDrive\Bureau\examDotnet\obj\Debug\net6.0\examDotnet.AssemblyInfoInputs.cache
+c:\Users\User\OneDrive\Bureau\examDotnet\obj\Debug\net6.0\examDotnet.AssemblyInfo.cs
+c:\Users\User\OneDrive\Bureau\examDotnet\obj\Debug\net6.0\examDotnet.csproj.CoreCompileInputs.cache
+c:\Users\User\OneDrive\Bureau\examDotnet\obj\Debug\net6.0\examDotnet.dll
+c:\Users\User\OneDrive\Bureau\examDotnet\obj\Debug\net6.0\refint\examDotnet.dll
+c:\Users\User\OneDrive\Bureau\examDotnet\obj\Debug\net6.0\examDotnet.pdb
+c:\Users\User\OneDrive\Bureau\examDotnet\obj\Debug\net6.0\examDotnet.genruntimeconfig.cache
+c:\Users\User\OneDrive\Bureau\examDotnet\obj\Debug\net6.0\ref\examDotnet.dll
